@@ -1,29 +1,114 @@
-<!Doctype Html>
-<html>
-  <head>
-    <title>WIP</title>
-  </head>
-  <style>
-    body {
-      background-color: white;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character Encoding & Viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Dwheeledress — Interactive Web Application</title>
+    <meta name="description" content="Explore Dwheeledress, a modern, responsive web application hosted on Lovable. Discover seamless interactive features directly in your browser.">
+    <meta name="keywords" content="Dwheeledress, web application, interactive platform, Lovable app, online experience">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Dwheeledress">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app/">
+
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app/">
+    <meta property="og:title" content="Dwheeledress — Interactive Web Application">
+    <meta property="og:description" content="Explore Dwheeledress, a modern, responsive web application hosted on Lovable. Discover seamless interactive features directly in your browser.">
+    <meta property="og:site_name" content="Dwheeledress">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app/">
+    <meta name="twitter:title" content="Dwheeledress — Interactive Web Application">
+    <meta name="twitter:description" content="Explore Dwheeledress, a modern, responsive web application hosted on Lovable. Discover seamless interactive features directly in your browser.">
+
+    <!-- JSON-LD Structured Data (WebSite & WebPage Schema) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app/#website",
+          "url": "https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app/",
+          "name": "Dwheeledress",
+          "description": "A modern, responsive web application hosted on Lovable.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app/#webpage",
+          "url": "https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app/",
+          "name": "Dwheeledress — Interactive Web Application",
+          "isPartOf": {
+            "@id": "https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app/#website"
+          },
+          "description": "Explore Dwheeledress, a modern, responsive web application hosted on Lovable. Discover seamless interactive features directly in your browser.",
+          "inLanguage": "en"
+        }
+      ]
     }
-    h1 {
-      text-align: center;
-      color: red;
-    }
-    a {
-      color: green;
-    }
-    .link {
-      background-color: red;
-    }
-  </style>
-  <body>
-    <h1>Work in progress 🚧</h1>
-    <p><b>Diese seite ist noch nicht fertig.</b></p>
-    <div class='link'>
-      <button id='Tutorial'>Tutorials</button>
-      <a type='_blank' href='https://mcxbuild.cc.cd'></a>
-    </div>
-  </body>
+    </script>
+
+    <!-- Tailwind CSS for clean base and fallback styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Full-Viewport Reset -->
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            background-color: #ffffff;
+        }
+        #app-frame {
+            width: 100vw;
+            height: 100vh;
+            border: none;
+            margin: 0;
+            padding: 0;
+            display: block;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="m-0 p-0 w-screen h-screen overflow-hidden bg-white">
+
+    <!-- Full-Viewport Embedded Application -->
+    <iframe
+        id="app-frame"
+        src="https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app"
+        title="Dwheeledress Interactive Web Application"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+        allowfullscreen
+        loading="eager"
+        referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+
+    <!-- Noscript Fallback for Accessibility & Crawlers without JS -->
+    <noscript>
+        <div class="flex min-h-screen flex-col items-center justify-center bg-slate-50 p-6 text-center font-sans text-slate-800">
+            <div class="max-w-md rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
+                <h1 class="mb-2 text-2xl font-bold text-slate-900">Dwheeledress</h1>
+                <p class="mb-6 text-sm leading-relaxed text-slate-600">
+                    JavaScript appears to be disabled in your browser. Please click the button below to access the application directly.
+                </p>
+                <a
+                    href="https://dwheeledressfkslkdkkfksjrnejnesskwkks.lovable.app"
+                    class="inline-block rounded-xl bg-slate-900 px-5 py-3 text-sm font-medium text-white transition hover:bg-slate-800">
+                    Open Dwheeledress
+                </a>
+            </div>
+        </div>
+    </noscript>
+
+</body>
 </html>
